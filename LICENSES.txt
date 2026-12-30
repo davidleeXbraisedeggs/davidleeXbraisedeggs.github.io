@@ -1,7 +1,9 @@
 遊戲裡用到別人的東西：
 
-1. 字體：昭源環方 Chiron GoRound TC（只留遊戲用到的字）
-https://github.com/chiron-fonts/chiron-go-round-tc
+1. 字體（只留遊戲用到的字，都是 SIL Open Font License 1.1）：
+昭源環方 Chiron GoRound TC  https://github.com/chiron-fonts/chiron-go-round-tc
+霞鶩文楷 LXGW WenKai TC  https://github.com/lxgw/LxgwWenkaiTC
+Zen Antique Soft  https://github.com/googlefonts/zen-antique
 
 Copyright 2025 The Chiron GoRound TC Project Authors (https://github.com/chiron-fonts/chiron-go-round-tc)
 
