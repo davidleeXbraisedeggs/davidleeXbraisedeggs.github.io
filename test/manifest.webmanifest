@@ -1,0 +1,37 @@
+{
+ "name": "邊境騎士團",
+ "short_name": "邊境騎士團",
+ "description": "塔上的燈熄了，這是十年來第一次。帶著騎士、弓箭手、聖職者和魔法師，走過七座塔的回合制戰棋 RPG。打開網頁就能玩，手機和電腦都可以，免費，不用下載。",
+ "lang": "zh-Hant",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#120b1c",
+ "theme_color": "#1c1228",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
